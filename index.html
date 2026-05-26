@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loehoer Corp | Platform Produk, Jasa & Layanan Digital Terpadu</title>
+  <!-- Modern Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css" />
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="dark-theme">
+  <!-- Glowing Background Orbs -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- Glassmorphic Navigation -->
+  <header class="topbar sticky-nav">
+    <div class="nav-container">
+      <a href="#" class="brand">Loehoer<span>Corp</span></a>
+      
+      <nav class="nav-links">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#pillars" class="nav-link">Tiga Pilar</a>
+        <a href="#simulator" class="nav-link">Checkout Simulator</a>
+        <a href="#mitra" class="nav-link">Mitra Seller</a>
+        <a href="#flows" class="nav-link">Alur Platform</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Shopping Cart Icon with Badge -->
+        <button class="cart-trigger btn-icon" id="cart-btn" aria-label="Lihat Keranjang">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        
+        <a href="#mitra" class="btn btn-nav-cta">
+          <span class="btn-text">Gabung Mitra</span>
+          <i class="fa-solid fa-arrow-trend-up"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="section-container hero-grid">
+        <div class="hero-content fade-in-up">
+          <div class="badge-premium">
+            <span class="badge-dot"></span>
+            <span>One-Stop Digital Ecosystem</span>
+          </div>
+          <h1>Satu Platform,<br><span class="text-gradient">Segala Kebutuhan</span></h1>
+          <p class="hero-description">
+            Integrasi produk fisik, jasa profesional, dan layanan digital dalam satu ekosistem terpadu. Cari, pesan, dan checkout kebutuhan Anda tanpa berpindah platform.
+          </p>
+
+          <!-- Interactive Search Mockup inside Hero -->
+          <div class="hero-search-wrapper">
+            <div class="search-bar">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input type="text" id="global-search-input" placeholder="Cari fashion, jasa foto, hosting website..." autocomplete="off">
+              <button class="btn btn-search">Cari</button>
+            </div>
+            <!-- Search Results Dropdown -->
+            <div class="search-results-dropdown" id="search-results">
+              <div class="results-grid">
+                <div class="result-column" id="res-products">
+                  <h4><i class="fa-solid fa-bag-shopping"></i> Produk Fisik</h4>
+                  <div class="result-items"></div>
+                </div>
+                <div class="result-column" id="res-services">
+                  <h4><i class="fa-solid fa-screwdriver-wrench"></i> Jasa Profesional</h4>
+                  <div class="result-items"></div>
+                </div>
+                <div class="result-column" id="res-digital">
+                  <h4><i class="fa-solid fa-code"></i> Layanan Digital</h4>
+                  <div class="result-items"></div>
+                </div>
+              </div>
+              <div class="search-results-footer">
+                Tampilkan semua hasil pencarian global untuk "<span id="search-query-display"></span>"
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">25K+</span>
+              <span class="stat-label">Rencana Pengguna</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Mitra Terverifikasi</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">3 Lini</span>
+              <span class="stat-label">Bisnis Terintegrasi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D visual tanpa container placeholder terpisah -->
+        <div class="hero-visual-wrapper fade-in-up delay-2">
+          <div class="hero-3d-placeholder" id="hero-3d-container" aria-label="3D model hero"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE SUMMARY & BRAND INTRO -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <p class="section-eyebrow">Ringkasan Eksekutif</p>
+          <h2 class="section-title">Solusi All-in-One Kebutuhan Modern</h2>
+          <p class="section-subtitle">
+            Loehoer Corp memecahkan fragmentasi pasar digital Indonesia. Kami menyatukan seller produk fisik, penyedia jasa, dan developer SaaS ke dalam satu portal terpadu.
+          </p>
+        </div>
+
+        <div class="about-cards-grid">
+          <div class="about-card-glow">
+            <div class="about-card">
+              <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+              <h3>Pencarian Multi-Kategori</h3>
+              <p>Temukan apa pun, mulai dari baju fashion kekinian, fotografer lokal terdekat, hingga script SaaS, semuanya dari satu kolom pencarian global.</p>
+            </div>
+          </div>
+
+          <div class="about-card-glow">
+            <div class="about-card">
+              <div class="card-icon"><i class="fa-solid fa-credit-card"></i></div>
+              <h3>Checkout Terpadu</h3>
+              <p>Gabungkan keranjang belanja Anda. Bayar satu kali untuk produk fisik, booking slot jasa, dan langganan hosting sekaligus. Pembayaran disalurkan otomatis ke masing-masing mitra.</p>
+            </div>
+          </div>
+
+          <div class="about-card-glow">
+            <div class="about-card">
+              <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <h3>Sistem Rekening Bersama (Escrow)</h3>
+              <p>Keamanan transaksi terjamin dengan penahanan dana platform (Escrow). Dana diteruskan ke mitra setelah produk tiba, jasa selesai dikerjakan, atau file digital diunduh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THREE PILLARS CATALOG SHOWCASE -->
+    <section id="pillars" class="pillars-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <p class="section-eyebrow">Lini Bisnis Utama</p>
+          <h2 class="section-title">Eksplorasi Tiga Pilar Utama</h2>
+          <p class="section-subtitle">Pilih kategori utama kami untuk melihat contoh produk, layanan, atau jasa yang tersedia di platform.</p>
+        </div>
+
+        <!-- Pillar Switch Tabs -->
+        <div class="tabs-wrapper">
+          <div class="tabs-container">
+            <button class="tab-btn active" data-tab="tab-produk">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span>🛍️ Produk Fisik</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-jasa">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <span>🔧 Jasa Profesional</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-digital">
+              <i class="fa-solid fa-code"></i>
+              <span>💻 Layanan Digital</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab Contents -->
+        <div class="tab-contents-container">
+          <!-- Pillar: Produk Fisik -->
+          <div class="tab-pane active" id="tab-produk">
+            <div class="pillar-intro">
+              <div class="pillar-info">
+                <h3>🛍️ Kategori Produk Fisik</h3>
+                <p>Menyediakan aneka produk kebutuhan fisik mulai dari fashion, gadget elektronik, hingga peralatan rumah tangga berkualitas tinggi dengan manajemen stok real-time dan perhitungan ongkir otomatis.</p>
+                <ul class="pillar-bullet-list">
+                  <li><i class="fa-solid fa-check"></i> Varian Produk (Warna, Ukuran, Tipe)</li>
+                  <li><i class="fa-solid fa-check"></i> Integrasi Ongkir Otomatis (JNE, J&T, SiCepat)</li>
+                  <li><i class="fa-solid fa-check"></i> Pengiriman Real-Time Tracking</li>
+                </ul>
+              </div>
+              <div class="pillar-items-grid" id="products-catalog">
+                <!-- Injected via JavaScript -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar: Jasa Profesional -->
+          <div class="tab-pane" id="tab-jasa">
+            <div class="pillar-intro">
+              <div class="pillar-info">
+                <h3>🔧 Jasa & Tenaga Profesional</h3>
+                <p>Temukan fotografer handal, desainer logo kreatif, programmer web, hingga jasa kebersihan rumah. Sistem booking terintegrasi memudahkan penjadwalan slot kerja.</p>
+                <ul class="pillar-bullet-list">
+                  <li><i class="fa-solid fa-check"></i> Sistem Booking Slot Kalender</li>
+                  <li><i class="fa-solid fa-check"></i> Form Brief Kebutuhan Kustom</li>
+                  <li><i class="fa-solid fa-check"></i> Portofolio dan Review Terverifikasi</li>
+                </ul>
+              </div>
+              <div class="pillar-items-grid" id="services-catalog">
+                <!-- Injected via JavaScript -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar: Layanan Digital -->
+          <div class="tab-pane" id="tab-digital">
+            <div class="pillar-intro">
+              <div class="pillar-info">
+                <h3>💻 Layanan & Produk Digital</h3>
+                <p>Dapatkan lisensi produk SaaS, hosting berkecepatan tinggi, template presentasi/CV, e-book, hingga video course interaktif. Akses unduh instan setelah verifikasi pembayaran.</p>
+                <ul class="pillar-bullet-list">
+                  <li><i class="fa-solid fa-check"></i> Unduh File Instan setelah Checkout</li>
+                  <li><i class="fa-solid fa-check"></i> Sistem Langganan SaaS Bulanan/Tahunan</li>
+                  <li><i class="fa-solid fa-check"></i> Pengiriman Hasil Kerja Kustom (Desain/Code)</li>
+                </ul>
+              </div>
+              <div class="pillar-items-grid" id="digital-catalog">
+                <!-- Injected via JavaScript -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CHECKOUT SIMULATOR -->
+    <section id="simulator" class="simulator-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <p class="section-eyebrow">Demo Interaktif</p>
+          <h2 class="section-title">Simulator Checkout Terpadu (Unified Checkout)</h2>
+          <p class="section-subtitle">Rasakan langsung kemudahan berbelanja lintas lini bisnis Loehoer Corp dalam satu alur transaksi pembayaran.</p>
+        </div>
+
+        <div class="simulator-grid">
+          <!-- Basket / Selection -->
+          <div class="simulator-panel basket-panel">
+            <h3><i class="fa-solid fa-cart-shopping text-gradient"></i> 1. Keranjang Belanja Terpadu</h3>
+            <p class="panel-desc">Pilih item dari kategori berbeda di bawah ini untuk ditambahkan ke keranjang tunggal Anda:</p>
+            
+            <div class="simulator-items-selector">
+              <!-- Item 1 -->
+              <div class="sim-item-row" data-id="p1">
+                <div class="sim-item-info">
+                  <span class="sim-category-tag prod-tag">🛍️ Produk</span>
+                  <h4>Jaket Denim Premium (Loehoer Apparels)</h4>
+                  <p class="sim-price">Rp 350.000</p>
+                </div>
+                <button class="btn-toggle-cart" data-id="p1">
+                  <i class="fa-solid fa-plus"></i> <span>Tambah</span>
+                </button>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="sim-item-row" data-id="j1">
+                <div class="sim-item-info">
+                  <span class="sim-category-tag jasa-tag">🔧 Jasa</span>
+                  <h4>Branding & Desain Logo (Agensi Kreatif Loehoer)</h4>
+                  <p class="sim-price">Rp 750.000</p>
+                </div>
+                <button class="btn-toggle-cart" data-id="j1">
+                  <i class="fa-solid fa-plus"></i> <span>Tambah</span>
+                </button>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="sim-item-row" data-id="d1">
+                <div class="sim-item-info">
+                  <span class="sim-category-tag dig-tag">💻 Digital</span>
+                  <h4>Hosting SaaS Starter Plan - 1 Tahun (Loehoer Cloud)</h4>
+                  <p class="sim-price">Rp 450.000</p>
+                </div>
+                <button class="btn-toggle-cart" data-id="d1">
+                  <i class="fa-solid fa-plus"></i> <span>Tambah</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Checkout & Split Invoice Visualizer -->
+          <div class="simulator-panel checkout-panel">
+            <h3><i class="fa-solid fa-receipt text-gradient"></i> 2. Ringkasan & Transparansi Biaya</h3>
+            
+            <div class="checkout-summary-box">
+              <div class="empty-cart-message" id="empty-cart-msg">
+                <i class="fa-regular fa-folder-open"></i>
+                <p>Keranjang Anda kosong. Silakan tambah item di sebelah kiri untuk memulai simulasi checkout.</p>
+              </div>
+              
+              <div class="cart-summary-details hidden" id="cart-details">
+                <table class="checkout-table">
+                  <thead>
+                    <tr>
+                      <th>Nama Item</th>
+                      <th>Kategori</th>
+                      <th class="text-right">Harga</th>
+                    </tr>
+                  </thead>
+                  <tbody id="cart-table-body">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+
+                <hr class="summary-divider">
+
+                <div class="price-row">
+                  <span>Subtotal</span>
+                  <span id="subtotal-val">Rp 0</span>
+                </div>
+                <div class="price-row">
+                  <span>Ongkir & Biaya Layanan</span>
+                  <span id="fees-val">Rp 0</span>
+                </div>
+                <div class="price-row total-row">
+                  <span>Total Tagihan (Escrow)</span>
+                  <span class="text-gradient" id="total-val">Rp 0</span>
+                </div>
+
+                <!-- Provider Split Analysis Visualizer -->
+                <div class="provider-split-box">
+                  <h4><i class="fa-solid fa-diagram-project"></i> Simulasi Distribusi Dana Mitra (Mekanisme Escrow):</h4>
+                  <p class="split-desc">Platform akan menampung total dana di rekening bersama dan menyalurkannya otomatis ke para mitra setelah potongan komisi Loehoer Corp (BR-01):</p>
+                  <div class="split-visuals" id="split-visuals-container">
+                    <!-- Dynamic -->
+                  </div>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="btn-pay-simulator">
+                  <span>Proses Bayar via Payment Gateway</span>
+                  <i class="fa-solid fa-credit-card"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MITRA SELLER BENEFITS & COMMISSION -->
+    <section id="mitra" class="mitra-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <p class="section-eyebrow">Pusat Kemitraan</p>
+          <h2 class="section-title">Tumbuh Bersama Loehoer Corp</h2>
+          <p class="section-subtitle">Dapatkan keuntungan maksimal dengan berbisnis di platform ekosistem terpadu kami.</p>
+        </div>
+
+        <div class="mitra-grid">
+          <!-- Left: Commission Details -->
+          <div class="mitra-info-box">
+            <h3>Mengapa Menjadi Mitra Loehoer Corp?</h3>
+            <p>Dibandingkan dengan marketplace tradisional, kami menawarkan integrasi penuh tiga pilar bisnis dengan sistem komisi yang transparan, penyelesaian sengketa terjamin, dan dashboard analitik tingkat lanjut.</p>
+            
+            <div class="commission-cards">
+              <div class="comm-card border-prod">
+                <span class="comm-icon"><i class="fa-solid fa-store"></i></span>
+                <h4>Produk Fisik</h4>
+                <div class="comm-rate text-gradient">5% - 10%</div>
+                <p>Pencairan H+2 setelah pesanan selesai diterima pembeli.</p>
+              </div>
+              <div class="comm-card border-jasa">
+                <span class="comm-icon"><i class="fa-solid fa-handshake"></i></span>
+                <h4>Jasa Profesional</h4>
+                <div class="comm-rate text-gradient">10% - 15%</div>
+                <p>Pencairan H+2 setelah pengerjaan selesai & disetujui.</p>
+              </div>
+              <div class="comm-card border-dig">
+                <span class="comm-icon"><i class="fa-solid fa-cloud-arrow-down"></i></span>
+                <h4>Layanan Digital</h4>
+                <div class="comm-rate text-gradient">10% - 20%</div>
+                <p>Pencairan instan H+1 setelah file berhasil diunduh.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Registration Simulator Widget -->
+          <div class="mitra-register-simulator">
+            <div class="glass-panel register-widget">
+              <h3>Daftar Mitra Baru (Simulasi Web)</h3>
+              <p>Rasakan kemudahan pendaftaran seller terverifikasi Loehoer Corp secara instan:</p>
+              
+              <form id="mitra-sim-form" onsubmit="return false;">
+                <div class="form-group">
+                  <label for="mitra-name">Nama Bisnis / Penyedia Jasa</label>
+                  <input type="text" id="mitra-name" placeholder="Contoh: Loehoer Design Studio" required>
+                </div>
+                <div class="form-group">
+                  <label for="mitra-type">Jenis Kemitraan</label>
+                  <select id="mitra-type" required>
+                    <option value="" disabled selected>Pilih Jenis Lini Bisnis</option>
+                    <option value="produk">Penjual Produk Fisik (Seller)</option>
+                    <option value="jasa">Penyedia Jasa Profesional (Service Provider)</option>
+                    <option value="digital">Penyedia Layanan Digital (SaaS / Template)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="mitra-ktp">Simulasi Upload KTP & Verifikasi Bank (BR-06)</label>
+                  <div class="file-upload-mock" id="ktp-upload-zone">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Tarik file KTP di sini atau <strong>klik untuk upload</strong></span>
+                    <input type="file" id="ktp-file-input" style="display: none;" accept="image/*">
+                  </div>
+                  <div class="upload-success-indicator hidden" id="ktp-upload-success">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span id="ktp-filename">ktp-user.jpg terunggah</span>
+                  </div>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="btn-register-mitra">
+                  <span>Daftarkan Mitra Sekarang</span>
+                  <i class="fa-solid fa-user-plus"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE USER FLOWS -->
+    <section id="flows" class="flows-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <p class="section-eyebrow">User Flow & Mekanisme</p>
+          <h2 class="section-title">Mekanisme Alur Kerja Platform</h2>
+          <p class="section-subtitle">Bagaimana Loehoer Corp beroperasi secara aman untuk pembeli maupun mitra penjual.</p>
+        </div>
+
+        <div class="flow-switcher">
+          <button class="flow-toggle-btn active" data-flow="flow-buyer">Alur Kerja Pembeli</button>
+          <button class="flow-toggle-btn" data-flow="flow-mitra">Alur Kerja Mitra Seller</button>
+        </div>
+
+        <div class="flow-display-container">
+          <!-- Buyer Flow -->
+          <div class="flow-content-pane active" id="flow-buyer">
+            <div class="flow-steps-grid">
+              <div class="flow-step-card">
+                <span class="step-num">01</span>
+                <h4>Eksplorasi Global</h4>
+                <p>Mencari produk, jasa, atau software di search bar global Loehoer Corp.</p>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              
+              <div class="flow-step-card">
+                <span class="step-num">02</span>
+                <h4>Checkout Terpadu</h4>
+                <p>Memasukkan aneka item ke keranjang dan membayar via Payment Gateway sekali jalan.</p>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+              <div class="flow-step-card">
+                <span class="step-num">03</span>
+                <h4>Rekening Escrow</h4>
+                <p>Dana aman disimpan di rekening escrow platform Loehoer Corp.</p>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+              <div class="flow-step-card">
+                <span class="step-num">04</span>
+                <h4>Konfirmasi & Review</h4>
+                <p>Setelah produk tiba, jasa rampung, atau SaaS diunduh, pembeli memberi ulasan untuk mencairkan dana.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mitra Flow -->
+          <div class="flow-content-pane" id="flow-mitra">
+            <div class="flow-steps-grid">
+              <div class="flow-step-card">
+                <span class="step-num">01</span>
+                <h4>Registrasi Akun</h4>
+                <p>Mendaftar sebagai mitra dan mengunggah dokumen verifikasi KTP + Rekening (BR-06).</p>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+              <div class="flow-step-card">
+                <span class="step-num">02</span>
+                <h4>Listing Katalog</h4>
+                <p>Membuat listing produk fisik, slot jadwal booking jasa, atau mengunggah file software digital.</p>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+              <div class="flow-step-card">
+                <span class="step-num">03</span>
+                <h4>Proses Pesanan</h4>
+                <p>Mengirimkan produk fisik, melaksanakan booking jasa kustom, atau menyerahkan file lisensi SaaS.</p>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+              <div class="flow-step-card">
+                <span class="step-num">04</span>
+                <h4>Pencairan Saldo</h4>
+                <p>Menerima bagi hasil dana bersih setelah potongan komisi platform Loehoer Corp (BR-02).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / FOOTER CTA -->
+    <section class="footer-cta scroll-reveal">
+      <div class="section-container cta-box text-center">
+        <h2>Siap Menjelajahi Era Baru Bisnis Digital?</h2>
+        <p>Bergabunglah dengan ribuan pengguna dan ratusan merchant profesional yang telah mempercayakan transaksi digital terpadu mereka.</p>
+        
+        <div class="newsletter-form-wrapper">
+          <form id="newsletter-form" class="newsletter-form" onsubmit="return false;">
+            <input type="email" id="news-email" placeholder="Masukkan alamat email Anda..." required autocomplete="off">
+            <button type="submit" class="btn btn-primary" id="btn-subscribe">Berlangganan Info</button>
+          </form>
+          <div class="success-message hidden" id="news-success">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Terima kasih! Anda telah terdaftar dalam sistem newsletter kami.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOSSARY FLOATING DIALOG ACTION -->
+  <button class="glossary-trigger-btn" id="glossary-btn" aria-label="Lihat Glosarium">
+    <i class="fa-solid fa-book"></i>
+    <span>Glosarium</span>
+  </button>
+
+  <!-- GLOSSARY POPUP MODAL -->
+  <div class="modal-backdrop hidden" id="glossary-modal">
+    <div class="glass-modal modal-content">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-book"></i> Glosarium Istilah Loehoer Corp</h3>
+        <button class="close-modal-btn" id="close-glossary">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="glossary-grid">
+          <div class="gloss-item">
+            <strong>Loehoer Corp</strong>
+            <p>Nama platform terpadu produk, jasa, dan layanan digital dalam satu ekosistem.</p>
+          </div>
+          <div class="gloss-item">
+            <strong>Mitra</strong>
+            <p>Penyedia produk fisik, jasa profesional, atau layanan digital yang terdaftar.</p>
+          </div>
+          <div class="gloss-item">
+            <strong>GMV (Gross Merchandise Value)</strong>
+            <p>Total nilai transaksi barang/jasa di platform Loehoer Corp dalam kurun waktu tertentu.</p>
+          </div>
+          <div class="gloss-item">
+            <strong>SaaS (Software as a Service)</strong>
+            <p>Model layanan digital berbasis langganan bulanan/tahunan (seperti web hosting).</p>
+          </div>
+          <div class="gloss-item">
+            <strong>Escrow (Rekening Bersama)</strong>
+            <p>Sistem penahanan dana pembayaran di pihak ketiga (platform Loehoer Corp) sampai transaksi dikonfirmasi tuntas demi menjaga keamanan kedua belah pihak.</p>
+          </div>
+          <div class="gloss-item">
+            <strong>Slot Booking</strong>
+            <p>Ketersediaan waktu/jadwal kalender yang dipublikasikan oleh penyedia jasa profesional untuk dipesan pengguna.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT BILLING PAYMENT MODAL -->
+  <div class="modal-backdrop hidden" id="payment-modal">
+    <div class="glass-modal modal-content payment-modal-content">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-wallet text-gradient"></i> Pembayaran Terpadu Loehoer Gate</h3>
+        <button class="close-modal-btn" id="close-payment">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="payment-modal-grid">
+          <!-- Details Left -->
+          <div class="payment-modal-left">
+            <span class="pay-label">Total Tagihan</span>
+            <div class="pay-total text-gradient" id="pay-modal-total">Rp 0</div>
+            
+            <div class="payment-methods-list">
+              <h4>Pilih Metode Pembayaran:</h4>
+              <label class="pay-method-option active">
+                <input type="radio" name="pay-method" value="qris" checked>
+                <span class="pay-method-name"><i class="fa-solid fa-qrcode"></i> QRIS (Gopay, OVO, DANA, dll)</span>
+              </label>
+              <label class="pay-method-option">
+                <input type="radio" name="pay-method" value="bank">
+                <span class="pay-method-name"><i class="fa-solid fa-building-columns"></i> Virtual Account Bank (Mandiri, BCA, BNI)</span>
+              </label>
+              <label class="pay-method-option">
+                <input type="radio" name="pay-method" value="cc">
+                <span class="pay-method-name"><i class="fa-solid fa-credit-card"></i> Kartu Kredit / Debit</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- QR Code Display Right -->
+          <div class="payment-modal-right text-center">
+            <div class="qris-box-wrapper" id="qris-view">
+              <p>Silakan pindai kode QRIS di bawah ini untuk menyelesaikan transaksi simulasi:</p>
+              <div class="qris-mock-code">
+                <!-- Glowing futuristic mockup QR code container -->
+                <div class="qr-corners"></div>
+                <i class="fa-solid fa-qrcode qr-icon"></i>
+                <div class="qr-scanner-line"></div>
+              </div>
+              <div class="pay-timer"><i class="fa-regular fa-clock"></i> Selesaikan pembayaran dalam 14:59</div>
+            </div>
+
+            <div class="other-pay-view hidden" id="other-pay-view">
+              <p>Simulasi instruksi pembayaran virtual account:</p>
+              <div class="va-mock-number">
+                <span>NOMOR VIRTUAL ACCOUNT:</span>
+                <strong id="va-number">8809 1234 5678 9012</strong>
+              </div>
+              <p class="va-notes">Gunakan bank pilihan Anda dan transfer persis sesuai jumlah total tagihan.</p>
+            </div>
+
+            <button class="btn btn-primary btn-block" id="btn-confirm-payment">
+              <span>Konfirmasi Bayar Sukses (Simulasi)</span>
+              <i class="fa-solid fa-circle-check"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS INVOICE MODAL -->
+  <div class="modal-backdrop hidden" id="invoice-modal">
+    <div class="glass-modal modal-content invoice-modal-content">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-circle-check text-green"></i> Pembayaran Berhasil!</h3>
+        <button class="close-modal-btn" id="close-invoice">&times;</button>
+      </div>
+      <div class="modal-body invoice-invoice-body">
+        <div class="invoice-container">
+          <div class="invoice-brand">Loehoer<span>Corp</span></div>
+          <div class="invoice-title-text">INVOICE DIGITAL #LC-INV-99381</div>
+          
+          <div class="invoice-meta-grid">
+            <div>
+              <span>Tanggal Pembayaran:</span>
+              <strong id="invoice-date">26 Mei 2026</strong>
+            </div>
+            <div>
+              <span>Status Transaksi:</span>
+              <strong class="status-success-badge">LUNAS (ESCROW ACTIVE)</strong>
+            </div>
+          </div>
+
+          <table class="invoice-table">
+            <thead>
+              <tr>
+                <th>Nama Item</th>
+                <th>Kategori</th>
+                <th class="text-right">Harga</th>
+              </tr>
+            </thead>
+            <tbody id="invoice-items-body">
+              <!-- Dynamic -->
+            </tbody>
+          </table>
+
+          <div class="invoice-totals">
+            <div class="inv-row">
+              <span>Subtotal:</span>
+              <span id="invoice-subtotal">Rp 0</span>
+            </div>
+            <div class="inv-row">
+              <span>Biaya Layanan:</span>
+              <span id="invoice-fees">Rp 0</span>
+            </div>
+            <div class="inv-row total-inv-row">
+              <span>Total Tagihan:</span>
+              <span id="invoice-total">Rp 0</span>
+            </div>
+          </div>
+
+          <div class="invoice-instructions">
+            <h4><i class="fa-solid fa-circle-info"></i> Langkah Selanjutnya:</h4>
+            <ul>
+              <li><strong>Produk Fisik:</strong> Seller telah diberi notifikasi untuk memproses pengiriman dalam 2x24 jam.</li>
+              <li><strong>Jasa Profesional:</strong> Provider akan mengonfirmasi pemesanan dan menghubungi Anda sesuai slot booking.</li>
+              <li><strong>Layanan Digital:</strong> Akses unduh file dan tautan aktivasi SaaS telah dikirim ke email terdaftar.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="invoice-actions text-center">
+          <button class="btn btn-secondary" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> Cetak Invoice PDF
+          </button>
+          <button class="btn btn-primary" id="btn-finish-invoice">Selesai</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#" class="brand">Loehoer<span>Corp</span></a>
+          <p>One-stop destination digital terpadu untuk produk fisik, jasa/profesional, dan produk SaaS berlisensi.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4>Lini Bisnis</h4>
+          <ul class="footer-links">
+            <li><a href="#pillars">🛍️ Produk Fisik</a></li>
+            <li><a href="#pillars">🔧 Jasa Profesional</a></li>
+            <li><a href="#pillars">💻 Layanan Digital</a></li>
+            <li><a href="#simulator">Checkout Terpadu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kemitraan</h4>
+          <ul class="footer-links">
+            <li><a href="#mitra">Daftar Mitra Seller</a></li>
+            <li><a href="#mitra">Sistem Komisi (BR-01)</a></li>
+            <li><a href="#mitra">Pencairan Escrow (BR-02)</a></li>
+            <li><a href="#mitra">Verifikasi Data (BR-06)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Bantuan & Kontak</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:halo@loehoercorp.id">Hubungi Customer Support</a></li>
+            <li><a href="#flows">Pusat Bantuan</a></li>
+            <li><a href="#" id="trigger-glossary-footer">Glosarium Platform</a></li>
+            <li><a href="#">Ketentuan Layanan & Privasi</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Loehoer Corp. All rights reserved. Dibuat dengan presisi untuk menyatukan segalanya.</p>
+        <p class="tech-stack-indicator">Next-Gen Architecture recommendation: Next.js 14 + TailwindCSS + PostgreSQL</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
